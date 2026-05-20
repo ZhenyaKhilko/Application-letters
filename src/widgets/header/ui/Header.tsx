@@ -29,16 +29,12 @@ export function Header({ count }: HeaderProps) {
             {displayCount}/{GOAL_COUNT} applications generated
           </span>
           {completed ? (
-            <span
-              className="flex h-7 w-7 items-center justify-center rounded-full bg-green-50"
+            <img
+              src="/assets/icon-check.svg"
+              alt=""
+              className="h-7 w-7 shrink-0"
               aria-hidden
-            >
-              <img
-                src="/assets/icon-check.svg"
-                alt=""
-                className="h-4 w-4"
-              />
-            </span>
+            />
           ) : (
             <GoalProgress total={GOAL_COUNT} current={displayCount} />
           )}
